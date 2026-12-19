@@ -1,6 +1,16 @@
-# Awesome-Observability-Data-Lakehouse
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Observability Data Lakehouse" width="100%" />
+</p>
 
-## Top Observability Data Lakehouse Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome-Observability-Data-Lakehouse
+
+## 🌟 Top Observability Data Lakehouse Ecosystem
 
 
 
@@ -40,83 +50,52 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global observability and telemetry data lakehouse market is estimated at **$25B–$35B+ annually** (spanning cloud observability, SIEM, and log/telemetry analytics) and is growing rapidly as enterprises decouple storage from compute using open table formats like Apache Iceberg and Parquet. The sector is **moderately fragmented** rather than winner-take-all: hyperscale data platforms (Databricks, Snowflake) and cybersecurity/APM giants (CrowdStrike, Dynatrace, Elastic) compete alongside specialized high-growth challengers (ClickHouse, Cribl, Axiom) and strong open-source alternatives.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Key Capabilities | Pricing | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[CrowdStrike Falcon LogScale](https://www.crowdstrike.com/)** | Next-Gen SIEM integrated with Falcon XDR; Splunk HEC-compatible endpoint (`/api/v1/ingest/hec`). | Custom enterprise quote per GB/day ingested & retention (Falcon Go endpoint starts at $59.99/device/yr; LogScale/SIEM is an add-on). | Free Tier: 10 GB/day third-party ingest (7-day retention) for Falcon Insight XDR customers; 15-day trial (read-only UI, no HEC ingest). | ~$240B market cap ($5.75B TTM revenue) |
+| **[Databricks Lakehouse](https://www.databricks.com/product/data-lakehouse)** | Serverless data lakehouse with Photon query engine, Unity Catalog governance, and native AI. | Pay-as-you-go per DBU: Data Engineering from $0.15/DBU, SQL Warehousing from $0.22/DBU, Interactive from $0.40/DBU, GenAI from $0.07/DBU. | Free Forever: Databricks Community Edition (shared micro-cluster, basic Spark/Delta Lake); Cloud trials via AWS/Azure/GCP free credits. | $236B valuation ($8B+ ARR) |
+| **[Snowflake Observe](https://www.snowflake.com/en/product/features/observe/)** | AI-powered observability on Snowflake with integrated AI SRE and Observe on Apache Iceberg (S3). | Logs from $0.49/GiB (30-day retention), Metrics from $0.008/DPM (13-mo retention), Traces from $0.59/GiB (30-day retention); unlimited retention $0.01/GiB/mo. | Free Trial: 14-day trial (no credit card; max 20 monitors, 10 alerts/hr, capped compute credits). Core Snowflake: 30-day trial with $400 credits. | ~$100B market cap ($4.68B–$5.9B revenue) |
+| **[ClickHouse Observability](https://clickhouse.com/observability)** | Fully managed observability on ClickHouse Cloud powered by ClickStack UI & ClickStack MCP server. | Logs & traces $0.20/GB ingested; metrics $0.10/M data points (50% public beta discount to $0.10/GB and $0.05/M; 30-day retention). | Free Trial: 30-day ClickHouse Cloud trial with $300 in free usage credits. | $25B valuation ($250M–$350M+ ARR) |
+| **[Dynatrace Grail](https://www.dynatrace.com/platform/grail/)** | Causal MPP data lakehouse unifying observability, security, and business data with DQL & Davis AI. | DPS consumption: Full-Stack $0.01/memory-GiB-hr; Grail logs/traces ingest $0.20/GiB, standard retention $0.0007/GiB-day, query scan $0.0035/GiB. | Free Trial: 15-day full-stack evaluation trial (time-bound, evaluation workload limits; no permanent free tier). | ~$13.5B market cap ($2.02B revenue) |
+| **[Elastic Cloud Hosted](https://www.elastic.co/pricing/)** | Managed Elasticsearch, Kibana, and Observability on AWS, Azure, or GCP with Elastic AI Assistant. | Standard from $99/mo (120GB storage/2 zones); Gold $114/mo; Platinum $131/mo; Enterprise $184/mo. | Free Trial: 14-day trial (1 active deployment, max 4 GB RAM/AZ up to 2 AZs, 4 GB ML node, no custom plugins). | ~$8.3B market cap ($1.87B TTM revenue) |
+| **[Cribl Lake](https://cribl.io/cribl-lake/)** | Cribl-managed telemetry data lake storing open formats (Parquet) with FinOps Center visibility. | 1 credit = $1: Cribl-Managed Lake $0.05/GB/mo, Direct Access $0.10/GB, Self-Managed BYOS $0.02/GB/mo. | Free Forever: Up to 1 TB/day ingest (Cribl Stream) and 50 GB Cribl Lake storage (1 worker group, 100 edge nodes). | $3.5B valuation ($300M+ ARR) |
+| **[Sumo Logic](https://www.sumologic.com/)** | Cloud-native SIEM and observability with 900+ Insight Rules, UEBA, and Supervised Active Intelligence. | Cloud Flex Credits: Essentials starts ~$3,000+/yr (custom volume packs; $0 ingest fee, ~$2.00–$3.15/TB scanned). | Free Forever: ~20 daily credits, up to 3 users, 7-day log retention; plus 14- to 30-day unthrottled enterprise trial. | $1.7B acquisition valuation (~$250M revenue) |
+| **[Panther](https://panther.com/)** | Detection-as-code SIEM on a single-tenant security data lake with SOC2/ISO27001/PCI compliance. | AWS Marketplace anchor: $50,000/yr per 1 TB/mo log ingestion (12-mo contract, 1-yr retention); mid-market ~50 GB/day runs $75K–$90K+/yr. | Free Trial: Guided PoC/evaluation trial via sales (time- and volume-limited; no permanent public free tier). | $1.4B valuation (~$56.6M revenue; acquired by Databricks) |
+| **[Axiom](https://axiom.co/)** | EventDB-based log management and event intelligence with Axiom Processing Language (APL). | Axiom Cloud starts at $25/mo base fee + usage (includes 1 TB loading, 100 GB-hrs query compute, 100 GB storage). | Free Forever: Personal plan $0/mo (500 GB/mo data loading, 10 GB-hrs query compute, 25 GB storage, 30-day retention). | Private ($41.4M VC raised; valuation undisclosed) |
 
 
 
-- **[Dynatrace Grail](https://www.dynatrace.com/platform/grail/)**  
+## 🛠️ Open-Source GitHub Projects
 
-  **The only causal data lakehouse with massively parallel processing (MPP)**—unifies observability, security, and business data in one schema-on-read store . **No indexes, no schemas, no storage management**—ingest, store, and run lightning-fast analytics at scale . **DQL (Dynatrace Query Language)** queries across all data without predefined schema—well-suited to observability events whose shape varies . **Davis AI** applies AI-driven analysis to all data in Grail, whether from OneAgent or OpenTelemetry ingestion . **Pricing**: consumption-based platform commitment with annual commitment, volume discounts, and flexible hourly pricing—**no monthly minimums, no per-user fees, no hidden surcharges** . **Best for**: Dynatrace customers wanting a causal lakehouse where AI and analytics operate on all telemetry without indexing overhead.
+- **[SigNoz](https://github.com/SigNoz/signoz)** <a href="https://github.com/SigNoz/signoz/stargazers"><img src="https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white" alt="SigNoz Stars"/></a>  
+  **Open-source APM and observability platform** (Apache 2.0) built natively on OpenTelemetry and ClickHouse—unifies logs, metrics, and traces with out-of-the-box dashboards, flamegraphs, and alerting. **Best for**: teams wanting a full-stack open-source alternative to Datadog/New Relic on ClickHouse.
 
+- **[Grafana Loki](https://github.com/grafana/loki)** <a href="https://github.com/grafana/loki/stargazers"><img src="https://img.shields.io/github/stars/grafana/loki?style=social&color=white" alt="Grafana Loki Stars"/></a>  
+  **Horizontally scalable, multi-tenant log aggregation system** inspired by Prometheus—indexes only metadata labels rather than full-text log content, storing compressed chunks in object storage (S3/GCS/Azure). **Best for**: Kubernetes and Prometheus-centric teams wanting cost-effective log storage.
 
+- **[OpenObserve](https://github.com/openobserve/openobserve)** <a href="https://github.com/openobserve/openobserve/stargazers"><img src="https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white" alt="OpenObserve Stars"/></a>  
+  **Cloud-native observability platform** built in Rust using Parquet on object storage—combines logs, metrics, traces, and RUM in a single binary with claimed up to 140× lower storage cost than Elasticsearch. **Best for**: teams wanting an all-in-one Rust/Parquet observability lakehouse.
 
-- **[Snowflake Observe](https://www.snowflake.com/en/product/features/observe/)**  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** <a href="https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers"><img src="https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white" alt="VictoriaMetrics Stars"/></a>  
+  **Fast, cost-effective time-series database and monitoring solution** (with VictoriaLogs for logs)—supports PromQL/MetricsQL, high-cardinality workloads, and horizontal clustering. **Best for**: high-scale metrics and time-series observability with minimal RAM/disk footprint.
 
-  **AI-powered observability at scale**—unifies logs, metrics, and traces on Snowflake's lakehouse with an **integrated AI SRE** . **Pricing**: logs **$0.49/GiB** (compute included, 30-day retention); metrics **$0.008/DPM** (13-month retention); traces **$0.59/GiB** (30-day retention); unlimited retention for **$0.01/GiB/month** . **No overages**—if over committed volume, Snowflake works to right-size capacity . **Unlimited users, alerts, dashboards, and data sources** . **Observe on Apache Iceberg** (GA): telemetry stored as Iceberg tables in **your own S3 bucket**—open format readable by any Iceberg-compatible engine (Spark, DuckDB, Trino, PyIceberg) via read-only Iceberg REST Catalog . **Best for**: teams wanting observability data in open formats under their own governance, with Snowflake-managed compaction and an AI SRE.
+- **[Quickwit](https://github.com/quickwit-oss/quickwit)** <a href="https://github.com/quickwit-oss/quickwit/stargazers"><img src="https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white" alt="Quickwit Stars"/></a>  
+  **Cloud-native search engine for logs and traces** written in Rust—queries data directly on S3/object storage with sub-second latency, stateless compute, and native OpenTelemetry ingestion. **Best for**: sub-second full-text search over petabyte-scale logs in object storage.
 
+- **[Uptrace](https://github.com/uptrace/uptrace)** <a href="https://github.com/uptrace/uptrace/stargazers"><img src="https://img.shields.io/github/stars/uptrace/uptrace?style=social&color=white" alt="Uptrace Stars"/></a>  
+  **Open-source APM powered by OpenTelemetry and ClickHouse**—provides distributed tracing, metrics, logs, and SQL-like query capabilities in a lightweight deployment. **Best for**: teams wanting a simple, fast OpenTelemetry APM backed by ClickHouse.
 
+- **[Parseable](https://github.com/parseablehq/parseable)** <a href="https://github.com/parseablehq/parseable/stargazers"><img src="https://img.shields.io/github/stars/parseablehq/parseable?style=social&color=white" alt="Parseable Stars"/></a>  
+  **Open-source, unified infrastructure observability platform** built in Rust on a **data lake architecture**—tracks logs, metrics, traces, and events across apps, agents, and systems. **Storage cost reduction**: up to **90% through columnar telemetry compression**. **Stateless compute over object storage**—storage and compute scale independently. **Single binary** with alerting, dashboards, anomaly detection, APM, PromQL, and SQL. **Best for**: teams wanting a purpose-built observability data lake in a single binary with OpenTelemetry support.
 
-- **[Databricks Lakehouse](https://www.databricks.com/product/data-lakehouse)**  
-
-  **Open, serverless data lakehouse** unifying data and analytics with native AI . **Predictive optimization** reduces manual tuning and operational costs . **Photon query engine** delivers extreme query performance at low cost—**9× better price/performance for ETL**, queries **5× faster than three years ago** . **Unity Catalog** provides unified governance and security. **Usage-based pricing with per-second billing**—pay only for products used . **Best for**: organizations wanting a unified lakehouse for BI, ETL, and AI workloads where observability data can live alongside business data.
-
-
-
-- **[ClickHouse Observability](https://clickhouse.com/observability)**  
-
-  **Public beta**—fully managed observability on ClickHouse Cloud, powered by open-source ClickStack . **Managed OTLP endpoint**: point OpenTelemetry collectors at the endpoint; ClickHouse handles ingestion, schemas, and storage . **Pricing**: logs and traces **$0.20/GB ingested**; metrics **$0.10/million data points** (50% discount during public beta to $0.10/GB and $0.05/M) . **ClickStack UI**: search logs, explore metrics, follow traces; turn queries into dashboards and alerts . **ClickStack MCP server**: purpose-built tools for agents to search logs, follow traces, and analyze event patterns—SQL for deeper joins and historical comparisons . **Best for**: teams wanting ClickHouse query performance without sizing compute or tuning schemas, with agent-accessible telemetry.
-
-
-
-- **[Axiom](https://axiom.co/)**  
-
-  **Pay-as-you-grow pricing** on a re-imagined EventDB architecture built from the ground up . **Always Free**: 1,000 GB data loading, 100 GB-hours query compute, 100 GB storage . **Axiom Cloud**: **$25/month platform fee** plus data loading compute (0.12 credits/GB starting, down to 0.06 at high volume), query compute, and compressed storage—**1 credit = $1** by default . **Volume discounts automatic** as usage grows; pre-purchased compute credits at discount, non-expiring . **Enterprise features à la carte**: SAML SSO $100/month, Directory Sync $100/month, RBAC $50/month, Audit Logs $50/month . **Cost example**: 20TB/month data with 12 months retention and 8,000 GB-hours queries costs **less than $4,000/month**—over 50% savings vs. other vendors per Axiom . **Best for**: teams wanting transparent, usage-based pricing with automatic volume discounts and à la carte enterprise features.
-
-
-
-- **[Cribl Lake](https://cribl.io/cribl-lake/)**  
-
-  **Cribl-managed data lake** storing data in open formats for access via Cribl Stream . **Pricing**: **Cribl-Managed Data Lake $0.05/GB** (30 days storage); **Direct Access $0.10/GB** (high-volume, less frequently accessed log data); **Self-Managed BYOS $0.02/GB** (bring your own storage, centralize management across clouds) . **FinOps Center**: track data usage changes over time, tie to events, visibility into credit balance and consumption by product . **Editions**: Free (1TB/day, 50GB lake), Standard (5TB/day), Enterprise (unlimited TB/day, multi-workspace, RBAC, 24×7 support) . **Best for**: organizations wanting a managed data lake for telemetry with open formats and FinOps visibility.
-
-
-
-- **[Panther](https://panther.com/)**  
-
-  **Detection-as-code SIEM** built on a security data lake—zero-ops overhead, lightning-fast data processing . **Transparent pricing based on monthly data ingest**—no additional feature, infrastructure, or service fees; pricing scales cost-effectively with exponential data growth . **Compliance**: SOC2 Type II, ISO27001, PCI; **single-tenant architecture** for data privacy; data storage in geographic region of choice . **Best for**: security teams wanting detection-as-code on a cost-effective security data lake without hidden fees.
-
-
-
-- **[CrowdStrike Falcon LogScale](https://www.crowdstrike.com/)**  
-
-  **Next-Gen SIEM** integrated with Falcon XDR ecosystem . **Pricing**: community edition **1 GB/day free**; license-dependent beyond—per-GB/day or Falcon bundle . **Splunk HEC-compatible endpoint** (`/api/v1/ingest/hec`) for external data ingestion . **Critical caveat**: Falcon EDR trial includes read-only Next-Gen SIEM UI but **does not include HEC ingest functionality**—a paid Falcon Next-Gen SIEM license is required for external data ingestion . **Best for**: CrowdStrike customers wanting SIEM integrated with Falcon XDR.
-
-
-
-- **[Elastic Cloud Hosted](https://www.elastic.co/pricing/)**  
-
-  **Managed Elasticsearch, Kibana, and Observability** on AWS, Azure, or Google Cloud . **Pricing tiers**: Standard **$99/month minimum** (120GB storage/2 zones); Gold **$114/month** adds reporting, third-party alert actions, Watcher, multi-stack monitoring; Platinum **$131/month** adds AI-assisted pipelines and Streams, log classification, service maps, tail-based sampling, SLOs, APM correlation, domain-specific ML rules; Enterprise **$184/month** adds searchable snapshots for large log/metrics/APM data and Elastic AI Assistant for O11y . **Best for**: Elastic-centric organizations wanting managed Elasticsearch with tiered observability capabilities.
-
-
-
-- **[Sumo Logic](https://www.sumologic.com/)**  
-
-  **Cloud-native SIEM and observability** with **Insight Rules Engine (900+ out-of-the-box rules)**, UEBA behavioral models, and **Supervised Active Intelligence** combining multiple ML capabilities . **Premium threat intelligence**: CrowdStrike, Intel471, and native feeds . **Playbooks** for automated remediation; **Alert Response** for contextual insights . **Compliance**: PCI, SOC2 Type 2, CSA, ISO, HIPAA . **Best for**: security operations teams wanting SIEM with built-in threat intelligence and ML-driven insights.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Parseable](https://github.com/parseablehq/parseable)**  
-
-  **Open-source, unified infrastructure observability platform** built in Rust on a **data lake architecture**—tracks logs, metrics, traces, and events across apps, agents, and systems . **Storage cost reduction**: up to **90% through columnar telemetry compression** . **Stateless compute over object storage**—storage and compute scale independently . **Single binary** with alerting, dashboards, anomaly detection, APM, PromQL, and SQL—no stitching multiple tools . **OpenTelemetry native**: drop-in replacement for existing OTel Collector setups . **Agent ready**: observe AI agents or use LLMs to analyze telemetry natively . **Best for**: teams wanting a purpose-built observability data lake in a single binary with OpenTelemetry support and significant storage cost reduction.
-
-
-
-- **[TelemetryFlow](https://github.com/telemetryflow/telemetryflow-overview)**  
-
-  **Enterprise-grade observability platform** (Apache 2.0, v1.4.0, production ready)—**100% OpenTelemetry Protocol (OTLP) compliant** . **Unified telemetry**: metrics, logs, traces, and exemplars in one platform with **ClickHouse storage** and pre-aggregation materialized views (50–90% query speedup) . **Multi-tenancy**: Region → Organization → Workspace → Tenant hierarchical isolation . **Security**: JWT, MFA, SSO (Google/GitHub/Azure/Okta), 5-tier RBAC, API keys . **Compliance**: audit logging, GDPR, SOC2, HIPAA support . **AI intelligence**: **MCP servers for Claude AI**, TFQL natural language queries . **Infrastructure agent** replaces Prometheus, KSM, node-exporter, FluentBit . **Best for**: teams wanting a self-hosted Datadog/New Relic alternative with ClickHouse storage, OTLP compliance, and AI agent integration.
+- **[TelemetryFlow](https://github.com/telemetryflow/telemetryflow-overview)** <a href="https://github.com/telemetryflow/telemetryflow-overview/stargazers"><img src="https://img.shields.io/github/stars/telemetryflow/telemetryflow-overview?style=social&color=white" alt="TelemetryFlow Stars"/></a>  
+  **Enterprise-grade observability platform** (Apache 2.0, v1.4.0, production ready)—**100% OpenTelemetry Protocol (OTLP) compliant**. **Unified telemetry**: metrics, logs, traces, and exemplars in one platform with **ClickHouse storage** and pre-aggregation materialized views. **AI intelligence**: **MCP servers for Claude AI**, TFQL natural language queries. **Best for**: teams wanting a self-hosted Datadog/New Relic alternative with ClickHouse storage, OTLP compliance, and AI agent integration.
 
 
 
@@ -172,9 +151,20 @@ Star the repo if you find it useful!
 
 
 
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Observability-Data-Lakehouse&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Observability-Data-Lakehouse&type=date&legend=top-left)
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Observability-Data-Lakehouse&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Observability-Data-Lakehouse&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome-Observability-Data-Lakehouse**! 🙏  
+If you found this curated list helpful, please consider giving it a ⭐ **star**, **forking** it, or **sharing** it with your team.
+
+☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
+
 ---
-
-
 
 **Made for platform engineers, SREs, and architects evaluating observability data lakehouse and telemetry storage infrastructure.**  
 
